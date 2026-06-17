@@ -4,7 +4,7 @@
   <img src="https://img.shields.io/badge/Main_Language-Python-blue?style=for-the-badge&logo=python" alt="Python">
   <img src="https://img.shields.io/badge/Framework-PyTorch-EE4C2C?style=for-the-badge&logo=pytorch" alt="PyTorch">
   <img src="https://img.shields.io/badge/Environment-Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab" alt="Google Colab">
-  <img src="https://img.shields.io/badge/OS-Arch_Linux-1793D1?style=for-the-badge&logo=archlinux" alt="Arch Linux">
+  <img src="https://img.shields.io/badge/OS-Ubuntu-1793D1?style=for-the-badge&logo=ubuntu" alt="ubuntu">
 </p>
 
 ---
